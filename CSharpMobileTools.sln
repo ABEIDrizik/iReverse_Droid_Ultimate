@@ -1,0 +1,33 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CSharpMobileTools", "CSharpMobileTools\CSharpMobileTools.csproj", "{3A2DEE85-43EC-4C8E-8378-F1C834B6248F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SprdTools", "SprdTools\SprdTools.csproj", "{f8a0e9e4-2b9a-4b3a-8f1e-6b8d9e2b1e4a}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MtkTools", "MtkTools\MtkTools.csproj", "{f7b7a1b3-6a3c-4b6d-8f9c-7e2a9b7e3a2c}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3A2DEE85-43EC-4C8E-8378-F1C834B6248F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3A2DEE85-43EC-4C8E-8378-F1C834B6248F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3A2DEE85-43EC-4C8E-8378-F1C834B6248F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3A2DEE85-43EC-4C8E-8378-F1C834B6248F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{f8a0e9e4-2b9a-4b3a-8f1e-6b8d9e2b1e4a}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{f8a0e9e4-2b9a-4b3a-8f1e-6b8d9e2b1e4a}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{f8a0e9e4-2b9a-4b3a-8f1e-6b8d9e2b1e4a}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{f8a0e9e4-2b9a-4b3a-8f1e-6b8d9e2b1e4a}.Release|Any CPU.Build.0 = Release|Any CPU
+		{f7b7a1b3-6a3c-4b6d-8f9c-7e2a9b7e3a2c}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{f7b7a1b3-6a3c-4b6d-8f9c-7e2a9b7e3a2c}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{f7b7a1b3-6a3c-4b6d-8f9c-7e2a9b7e3a2c}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{f7b7a1b3-6a3c-4b6d-8f9c-7e2a9b7e3a2c}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
